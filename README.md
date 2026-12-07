@@ -1,14 +1,20 @@
 # Hi, I'm Danilo Carolino
 
-Software engineer focused on backend and DevOps. I build products from scratch, design and consume
-APIs, and have specialized in financial solutions.
+**Technical Lead & AI Developer** | 15+ years building backend, APIs and financial systems, now applying
+LLMs and AI agents to real products.
 
-- Currently building at [Arquitech](https://github.com/arquitt), also contributing to
-  [DCO Tecnologia](https://github.com/dcotecnologia)
-- Main stack: Python and Ruby, picking the right language and framework for the problem
-- Experience managing infrastructure as a DevOps engineer, running and operating workloads on AWS
+- Technical Lead at [Arquitech](https://github.com/arquitt): AI agents and LLM-based solutions for financial and capital markets
+- Creator of [KubeScope](https://github.com/dcotecnologia/kubescope), an open source Kubernetes IDE, and of Gabi, its built-in AI assistant (Claude Code / Codex)
+- Experience automating the development pipeline with AI
+- Main stack: Python (FastAPI) and Ruby, plus AWS, Docker and PostgreSQL
+- Founder of [DCO Tecnologia](https://github.com/dcotecnologia): apps and systems, including financial systems for fintechs
 - Linux enthusiast and a believer in collaborative open source
-- I work best with good development practices, clear communication, and well-defined processes
+
+---
+
+**PT:** Technical Lead & AI Developer com mais de 15 anos de experiencia em backend, APIs e sistemas
+financeiros, hoje aplicando LLMs e agentes de IA em produtos reais. Criador do KubeScope, uma IDE open
+source para Kubernetes com a assistente de IA Gabi, e fundador da DCO Tecnologia.
 
 ## Stack
 
@@ -20,6 +26,7 @@ APIs, and have specialized in financial solutions.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ## Contact
